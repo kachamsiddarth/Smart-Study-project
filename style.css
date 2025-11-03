@@ -1,0 +1,332 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f3f6fd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #2196f3, #1e88e5);
+  color: white;
+  width: 100%;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* user info area at right of header */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-weight: 500;
+}
+/* --- Open Discussion Button --- */
+.community-btn {
+  background-color: #ffffff;
+  color: #1565c0;
+  border: 2px solid #1565c0;
+  border-radius: 30px;
+  padding: 8px 18px;
+  margin-left: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.community-btn:hover {
+  background-color: #1565c0;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+
+/* Home button (if you have one) */
+.home-btn {
+  background: #ffffff;
+  color: #1976d2;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.home-btn:hover {
+  background: #e3f2fd;
+  transform: scale(1.03);
+}
+
+/* Main Container */
+.main-container {
+  width: 100%;
+  max-width: 1100px;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---- Form Section (Add Subject Card) ---- */
+.form-section {
+  background: #ffffff;
+  padding: 35px 45px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.form-section:hover {
+  transform: translateY(-4px);
+}
+
+.form-section h2 {
+  text-align: center;
+  color: #1565c0;
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Input Labels & Fields */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+}
+
+select,
+input[type="date"],
+input[type="number"],
+input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1.5px solid #cfd8dc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background-color: #fafbff;
+}
+
+select:focus,
+input:focus {
+  border-color: #1e88e5;
+  outline: none;
+  box-shadow: 0 0 6px rgba(30, 136, 229, 0.3);
+}
+
+/* Add Subject Button */
+button[type="submit"] {
+  width: 100%;
+  background: #1e88e5;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3);
+}
+
+button[type="submit"]:hover {
+  background: #1565c0;
+  transform: translateY(-2px);
+}
+
+/* ---- Dashboard ---- */
+.dashboard {
+  margin-top: 60px;
+  text-align: center;
+  width: 90%;
+  max-width: 600px;
+}
+
+.dashboard h2 {
+  color: #1565c0;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+#schedule {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  color: #555;
+}
+
+/* ---- Subject Card Styling ---- */
+#schedule .subject-card {
+  background: #f9fbff;
+  border-left: 5px solid #1e88e5;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 18px;
+  margin-bottom: 20px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#schedule .subject-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+#schedule .subject-card h3 {
+  color: #1565c0;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+#schedule .subject-card p {
+  color: #555;
+  margin: 3px 0;
+  font-size: 0.95rem;
+}
+
+#schedule .subject-card button {
+  background: #ff5252;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#schedule .subject-card button:hover {
+  background: #e53935;
+  transform: scale(1.05);
+}
+
+/* ---- Logout Button (NEW / UPDATED) ---- */
+.logout-btn {
+  background-color: #ffffff;
+  color: #1565c0;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(21, 101, 192, 0.15);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logout-btn:hover {
+  background-color: #e3f2fd;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(21, 101, 192, 0.25);
+}
+
+.logout-btn:active {
+  transform: scale(0.98);
+}
+
+/* Optional icon spacing inside logout */
+.logout-btn .icon {
+  font-size: 1.05rem;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .form-section {
+    padding: 30px;
+    width: 90%;
+  }
+
+  /* Dashboard summary */
+#dashboard-summary {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.progress-bar-container {
+  background: #e3f2fd;
+  border-radius: 8px;
+  height: 10px;
+  margin: 8px 0 15px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #1e88e5;
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.4s ease;
+}
+
+.progress-bar-container.overall {
+  height: 15px;
+}
+
+.update-btn {
+  background: #43a047;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.update-btn:hover {
+  background: #2e7d32;
+}
+
+
+
+
+
+
+
+
+}

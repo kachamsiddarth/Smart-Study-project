@@ -1,0 +1,144 @@
+/* --- Global Styles --- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f5f8ff;
+  color: #222;
+}
+
+/* --- Navigation --- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1976d2;
+  color: white;
+  padding: 15px 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #bbdefb;
+  text-decoration: underline;
+}
+
+/* --- Discussion Section --- */
+.discussion {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.discussion h2 {
+  color: #1565c0;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+
+.subtext {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.discussion-container {
+  text-align: left;
+}
+
+/* --- Form --- */
+.discussion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.discussion-form input,
+.discussion-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfd8dc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.discussion-form input:focus,
+.discussion-form textarea:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 4px rgba(25, 118, 210, 0.3);
+  outline: none;
+}
+
+.discussion-form button {
+  align-self: flex-end;
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.discussion-form button:hover {
+  background: #125ea2;
+}
+
+/* --- Posts --- */
+.discussion-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post {
+  background: #f1f5ff;
+  border-left: 5px solid #1976d2;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.post h4 {
+  color: #0d47a1;
+  margin: 0 0 5px;
+}
+
+.post p {
+  margin: 5px 0 10px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.post small {
+  color: #777;
+  font-size: 0.85rem;
+}

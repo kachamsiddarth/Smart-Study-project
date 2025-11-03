@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Discussion - Smart Study Planner</title>
+  <link rel="stylesheet" href="discussion.css">
+</head>
+<body>
+  <!-- 🔹 Navigation Bar -->
+  <nav>
+    <div class="logo">📘 Smart Study</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="planner.html">Planner</a></li>
+      <li><a href="discussion.html" class="active">Open Discussion</a></li>
+      <li><a href="auth.html">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- 🔹 Discussion Section -->
+  <section class="discussion">
+    <h2>💬 Open Discussion Forum</h2>
+    <p class="subtext">Join the conversation — share study tips, ask questions, or motivate others!</p>
+
+    <div class="discussion-container">
+      <form id="discussionForm" class="discussion-form">
+        <input type="text" id="author" placeholder="Your name" required />
+        <textarea id="postContent" rows="3" placeholder="Write your message..." required></textarea>
+        <button type="submit">Post</button>
+      </form>
+
+      <div id="discussionFeed" class="discussion-feed"></div>
+    </div>
+  </section>
+
+  <script src="discussion.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body onload="checkAuth()">
+  <!-- Header -->
+  <header>
+    <h1>📘 Smart Study Planner</h1>
+    <div class="right-section">
+  <span>👋 Welcome, Sam_07!</span>
+  <a href="discussion.html" class="community-btn">💬 Open Discussion</a>
+  <button class="logout-btn">Logout</button>
+</div>
+
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-container">
+    <!-- Add Subject Section -->
+    <section class="form-section">
+      <h2>Add Subject</h2>
+
+      <label for="subject">Subject</label>
+      <select id="subject">
+        <option value="">Select Subject</option>
+        <option value="Math">Math</option>
+        <option value="Physics">Physics</option>
+        <option value="Chemistry">Chemistry</option>
+        <option value="Biology">Biology</option>
+        <option value="History">History</option>
+        <option value="Computer Science">Computer Science</option>
+      </select>
+
+      <label for="deadline">Deadline</label>
+      <input type="date" id="deadline" placeholder="dd-mm-yyyy" />
+
+      <label for="hours">Total Hours</label>
+      <input type="number" id="hours" placeholder="Enter total study hours" />
+
+      <button type="submit" onclick="addSubject()">Add Subject</button>
+    </section>
+
+    <!-- Study Plan Section -->
+    <section class="dashboard">
+      <h2>Your Study Plan</h2>
+      <div id="schedule">
+        <p>No subjects added yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 🔹 Community Section
+<section class="community">
+  <h2>💬 Open Study Community</h2>
+  <p class="subtext">Share your thoughts, study tips, or ask questions with others!</p>
+
+  <div class="community-container">
+    <div class="post-form">
+      <input type="text" id="postAuthor" placeholder="Your name" />
+      <textarea id="postContent" rows="3" placeholder="Write something..."></textarea>
+      <button onclick="addPost()">Post</button>
+    </div>
+
+    <div id="communityFeed" class="community-feed">
+     
+    </div>
+  </div>
+</section> -->
+
+
+  <script src="script.js"></script>
+</body>
+</html>
